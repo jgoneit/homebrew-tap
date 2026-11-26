@@ -1,28 +1,28 @@
 class Jaekit < Formula
   desc "Seal Core (ha) and Spar (spar): recorded completion for coding-agent goals"
   homepage "https://github.com/jgoneit/jaekit"
-  version "0.1.8"
+  version "0.1.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/jgoneit/jaekit/releases/download/v0.1.8/ha_0.1.8_darwin_arm64.tar.gz"
-      sha256 "c91a69356a0a307703da430c93a06f2f223b057871154cfbfc4574e4537b157f"
+      url "https://github.com/jgoneit/jaekit/releases/download/v0.1.9/ha_0.1.9_darwin_arm64.tar.gz"
+      sha256 "a9fd573ce3edfb8c7fefb371093bcc28da7acae876cbea6bd08a7ed755346526"
     end
     on_intel do
-      url "https://github.com/jgoneit/jaekit/releases/download/v0.1.8/ha_0.1.8_darwin_amd64.tar.gz"
-      sha256 "75b6b9736780db7a56d50dd0818a7381b1b5ef4dfc00a92adbe0d31cb8ab7a37"
+      url "https://github.com/jgoneit/jaekit/releases/download/v0.1.9/ha_0.1.9_darwin_amd64.tar.gz"
+      sha256 "1c3a4f97e9c4145ebc6b27ebf8ca86b4ff6a079973f71a6975f81961a84dc6b1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jgoneit/jaekit/releases/download/v0.1.8/ha_0.1.8_linux_arm64.tar.gz"
-      sha256 "23faf5d2f2591902cbfe06cf3c7e11581d3bc1adb668ce3075087acfa488119c"
+      url "https://github.com/jgoneit/jaekit/releases/download/v0.1.9/ha_0.1.9_linux_arm64.tar.gz"
+      sha256 "7568b84b64c964fbb08e0674cb8cb1ac3095def5f1fd197a8cfb56cfede91967"
     end
     on_intel do
-      url "https://github.com/jgoneit/jaekit/releases/download/v0.1.8/ha_0.1.8_linux_amd64.tar.gz"
-      sha256 "d55a1e46d0f6fe45dbd42f69ee4dfe28edb684a3428b4d9afef901ee553ba2dd"
+      url "https://github.com/jgoneit/jaekit/releases/download/v0.1.9/ha_0.1.9_linux_amd64.tar.gz"
+      sha256 "80390a211c0e00c0e836fb6fe9fef8dce64731ef6b97d8a52416c4666cce5f55"
     end
   end
 
